@@ -1,0 +1,116 @@
+2026-02-03 00:13:38,538 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:13:38,542 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:13:38,542 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:14:17,127 - agent - INFO - vector_store.py:75 - 交叉编码器初始化成功: cross-encoder/ms-marco-MiniLM-L-6-v2
+2026-02-03 00:17:38,345 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:17:38,349 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:17:38,349 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:17:38,350 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:17:38,350 - agent - INFO - vector_store.py:91 - 使用纯向量检索策略
+2026-02-03 00:17:39,095 - agent - INFO - vector_store.py:100 - 使用纯关键词检索策略
+2026-02-03 00:17:39,098 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:17:39,098 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:17:40,526 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:17:40,529 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:17:40,529 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:17:40,529 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:17:42,624 - agent - ERROR - test_final.py:109 - RAG服务测试失败: request_id: ffead6d1-7b6f-4f58-9c65-c8d33289da3a 
+ status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\biancheng\AI大模型RAG与智能体开发_Agent项目\test_final.py", line 98, in test_rag_service
+    result = rag.rag_summarize(query)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biancheng\AI大模型RAG与智能体开发_Agent项目\rag\rag_service.py", line 46, in rag_summarize
+    return self.chain.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\runnables\base.py", line 3151, in invoke
+    input_ = context.run(step.invoke, input_, config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1121, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\language_models\chat_models.py", line 931, in generate
+    self._generate_with_cache(
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1225, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\chat_models\tongyi.py", line 669, in _generate
+    resp = self.completion_with_retry(**params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\chat_models\tongyi.py", line 540, in completion_with_retry
+    return _completion_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\chat_models\tongyi.py", line 538, in _completion_with_retry
+    return check_response(resp)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\llms\tongyi.py", line 61, in check_response
+    raise ValueError(
+ValueError: request_id: ffead6d1-7b6f-4f58-9c65-c8d33289da3a 
+ status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-02-03 00:19:16,091 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:19:16,095 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:19:16,095 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:19:16,095 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:19:16,096 - agent - INFO - vector_store.py:91 - 使用纯向量检索策略
+2026-02-03 00:19:17,070 - agent - INFO - vector_store.py:100 - 使用纯关键词检索策略
+2026-02-03 00:19:17,071 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:19:17,071 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:19:18,887 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:19:18,889 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:19:18,889 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:19:18,889 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:40:42,872 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:40:42,875 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:40:42,876 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:40:42,876 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:41:06,823 - agent - INFO - vector_store.py:45 - 从向量库获取了 326 个文档用于BM25
+2026-02-03 00:41:06,826 - agent - INFO - vector_store.py:64 - BM25检索器初始化成功
+2026-02-03 00:41:06,826 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:41:06,827 - agent - INFO - vector_store.py:134 - 混合检索器已创建（无重排序）
+2026-02-03 00:41:06,935 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-03 00:41:06,936 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 扫地机器人故障？
+2026-02-03 00:41:30,044 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-03 00:41:30,044 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 电量消耗过快
+2026-02-03 00:41:32,753 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-03 00:41:32,753 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人电量消耗过快的原因及解决方法'}
+2026-02-03 00:41:39,612 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-03 00:41:41,440 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-03 00:41:41,440 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人电量消耗过快的可能原因包括：电池老化、电量检测模块故障、未校准电池、清扫模式未设为待机导致待机耗电，或传感器被灰尘遮挡引发频繁暂停增加能耗。解决方法包括：对电池进行满充满放3次以校准；若电池老化或鼓包，应更换原装电池；清洁机身传感器和风道，确保无堵塞；日常使用后将清扫模式调至“待机”；如问题持续，联系售后检测主板或电量检测模块。
+2026-02-03 00:56:08,678 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-03 00:56:08,678 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我想查一下user_id为1001的使用情况。
+2026-02-03 00:56:14,547 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-02-03 00:56:14,548 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-03 00:56:14,548 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-02-03 00:56:14,635 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-03 00:56:14,635 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-02
+2026-02-03 00:56:18,908 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-02-03 00:56:18,908 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-02'}
+2026-02-03 00:56:18,909 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-02-03 00:56:20,362 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-03 00:56:20,362 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "65㎡公寓 | 单身 | 木地板", "效率": "覆盖率:86%\\n日均清扫:46㎡\\n漏扫区域:沙发底部（高度不足）", "耗材": "主刷寿命:剩余55天\\nHEPA滤网:剩余35%", "对比": "优于68%同面积用户（清洁频率更高）"}

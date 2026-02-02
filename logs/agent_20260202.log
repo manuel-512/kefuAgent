@@ -1,0 +1,227 @@
+2026-02-02 23:58:14,643 - agent - INFO - vector_store.py:165 - [加载知识库]D:\biancheng\AI大模型RAG与智能体开发_Agent项目\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-02-02 23:58:14,644 - agent - INFO - vector_store.py:165 - [加载知识库]D:\biancheng\AI大模型RAG与智能体开发_Agent项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-02-02 23:58:14,645 - agent - INFO - vector_store.py:165 - [加载知识库]D:\biancheng\AI大模型RAG与智能体开发_Agent项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-02-02 23:58:14,646 - agent - INFO - vector_store.py:165 - [加载知识库]D:\biancheng\AI大模型RAG与智能体开发_Agent项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-02-02 23:58:14,647 - agent - INFO - vector_store.py:165 - [加载知识库]D:\biancheng\AI大模型RAG与智能体开发_Agent项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-02-02 23:58:14,647 - agent - INFO - vector_store.py:165 - [加载知识库]D:\biancheng\AI大模型RAG与智能体开发_Agent项目\data\选购指南.txt内容已经存在知识库内，跳过
+2026-02-02 23:58:14,648 - agent - WARNING - vector_store.py:42 - 没有文档可用于初始化BM25检索器
+2026-02-02 23:58:14,648 - agent - INFO - vector_store.py:88 - 使用混合检索策略
+2026-02-02 23:58:14,648 - agent - WARNING - vector_store.py:90 - BM25检索器未初始化，回退到纯向量检索
+2026-02-02 23:58:15,211 - agent - ERROR - test_hybrid_retrieval.py:58 - 查询失败: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+Traceback (most recent call last):
+  File "D:\biancheng\AI大模型RAG与智能体开发_Agent项目\test_hybrid_retrieval.py", line 46, in test_hybrid_retrieval
+    results = retriever.invoke(query)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\retrievers.py", line 216, in invoke
+    result = self._get_relevant_documents(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\vectorstores\base.py", line 1040, in _get_relevant_documents
+    docs = self.vectorstore.similarity_search(query, **kwargs_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 748, in similarity_search
+    docs_and_scores = self.similarity_search_with_score(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 848, in similarity_search_with_score
+    query_embedding = self._embedding_function.embed_query(query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 170, in embed_query
+    embedding = embed_with_retry(
+                ^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+2026-02-02 23:58:15,796 - agent - ERROR - test_hybrid_retrieval.py:58 - 查询失败: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+Traceback (most recent call last):
+  File "D:\biancheng\AI大模型RAG与智能体开发_Agent项目\test_hybrid_retrieval.py", line 46, in test_hybrid_retrieval
+    results = retriever.invoke(query)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\retrievers.py", line 216, in invoke
+    result = self._get_relevant_documents(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\vectorstores\base.py", line 1040, in _get_relevant_documents
+    docs = self.vectorstore.similarity_search(query, **kwargs_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 748, in similarity_search
+    docs_and_scores = self.similarity_search_with_score(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 848, in similarity_search_with_score
+    query_embedding = self._embedding_function.embed_query(query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 170, in embed_query
+    embedding = embed_with_retry(
+                ^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+2026-02-02 23:58:16,332 - agent - ERROR - test_hybrid_retrieval.py:58 - 查询失败: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+Traceback (most recent call last):
+  File "D:\biancheng\AI大模型RAG与智能体开发_Agent项目\test_hybrid_retrieval.py", line 46, in test_hybrid_retrieval
+    results = retriever.invoke(query)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\retrievers.py", line 216, in invoke
+    result = self._get_relevant_documents(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\vectorstores\base.py", line 1040, in _get_relevant_documents
+    docs = self.vectorstore.similarity_search(query, **kwargs_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 748, in similarity_search
+    docs_and_scores = self.similarity_search_with_score(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 848, in similarity_search_with_score
+    query_embedding = self._embedding_function.embed_query(query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 170, in embed_query
+    embedding = embed_with_retry(
+                ^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+2026-02-02 23:58:16,870 - agent - ERROR - test_hybrid_retrieval.py:58 - 查询失败: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+Traceback (most recent call last):
+  File "D:\biancheng\AI大模型RAG与智能体开发_Agent项目\test_hybrid_retrieval.py", line 46, in test_hybrid_retrieval
+    results = retriever.invoke(query)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\retrievers.py", line 216, in invoke
+    result = self._get_relevant_documents(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\vectorstores\base.py", line 1040, in _get_relevant_documents
+    docs = self.vectorstore.similarity_search(query, **kwargs_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 748, in similarity_search
+    docs_and_scores = self.similarity_search_with_score(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 848, in similarity_search_with_score
+    query_embedding = self._embedding_function.embed_query(query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 170, in embed_query
+    embedding = embed_with_retry(
+                ^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manual\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 401 
+ code: InvalidApiKey 
+ message: Invalid API-key provided.
+2026-02-02 23:58:16,927 - agent - INFO - vector_store.py:75 - 使用纯向量检索策略
+2026-02-02 23:58:17,597 - agent - WARNING - vector_store.py:42 - 没有文档可用于初始化BM25检索器
+2026-02-02 23:58:17,598 - agent - INFO - vector_store.py:84 - 使用纯关键词检索策略
+2026-02-02 23:58:18,148 - agent - WARNING - vector_store.py:42 - 没有文档可用于初始化BM25检索器
+2026-02-02 23:58:18,148 - agent - INFO - vector_store.py:88 - 使用混合检索策略
+2026-02-02 23:58:18,148 - agent - WARNING - vector_store.py:90 - BM25检索器未初始化，回退到纯向量检索
+2026-02-03 00:00:01,039 - agent - INFO - vector_store.py:91 - 使用纯向量检索策略
+2026-02-03 00:00:01,764 - agent - INFO - vector_store.py:45 - 从向量库获取了 0 个文档用于BM25
+2026-02-03 00:00:01,765 - agent - WARNING - vector_store.py:58 - 没有文档可用于初始化BM25检索器
+2026-02-03 00:00:01,765 - agent - INFO - vector_store.py:100 - 使用纯关键词检索策略
+2026-02-03 00:00:02,441 - agent - INFO - vector_store.py:45 - 从向量库获取了 0 个文档用于BM25
+2026-02-03 00:00:02,442 - agent - WARNING - vector_store.py:58 - 没有文档可用于初始化BM25检索器
+2026-02-03 00:00:02,442 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:00:02,442 - agent - WARNING - vector_store.py:106 - BM25检索器未初始化，回退到纯向量检索
+2026-02-03 00:02:00,352 - agent - INFO - vector_store.py:45 - 从向量库获取了 0 个文档用于BM25
+2026-02-03 00:02:00,353 - agent - WARNING - vector_store.py:58 - 没有文档可用于初始化BM25检索器
+2026-02-03 00:02:00,353 - agent - INFO - vector_store.py:104 - 使用混合检索策略
+2026-02-03 00:02:00,353 - agent - WARNING - vector_store.py:106 - BM25检索器未初始化，回退到纯向量检索

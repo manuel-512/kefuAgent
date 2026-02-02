@@ -1,0 +1,10 @@
+2026-02-03 02:20:25,542 - postgres_handler - ERROR - postgres_handler.py:66 - 初始化数据库连接池失败: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+
+2026-02-03 02:34:09,258 - postgres_handler - INFO - postgres_handler.py:63 - 数据库连接池初始化成功
+2026-02-03 02:34:09,259 - postgres_handler - INFO - postgres_handler.py:41 - PostgreSQL处理器初始化完成，连接数据库: kefu_db
+2026-02-03 02:34:09,259 - postgres_handler - INFO - postgres_handler.py:332 - 数据库连接测试成功
+2026-02-03 02:34:09,269 - postgres_handler - INFO - postgres_handler.py:342 - 数据库连接池已关闭
+2026-02-03 02:41:48,897 - postgres_handler - INFO - postgres_handler.py:63 - 数据库连接池初始化成功
+2026-02-03 02:41:48,897 - postgres_handler - INFO - postgres_handler.py:41 - PostgreSQL处理器初始化完成，连接数据库: kefu_db
+2026-02-03 02:41:48,897 - postgres_handler - INFO - postgres_handler.py:332 - 数据库连接测试成功
+2026-02-03 02:41:48,913 - postgres_handler - INFO - postgres_handler.py:342 - 数据库连接池已关闭

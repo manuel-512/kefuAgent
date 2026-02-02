@@ -1,0 +1,3 @@
+chat_model_name: qwen3-max
+embedding_model_name: text-embedding-v4
+DASHSCOPE_API_KEY: sk-da256c452bfb48b9825da2a2565d6512

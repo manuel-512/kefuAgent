@@ -1,0 +1,19 @@
+collection_name: agent
+persist_directory: rag/chroma_db
+k: 3
+data_path: data
+md5_hex_store: md5.text
+allow_knowledge_file_type: ["txt", "pdf"]
+
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n", "\n", ".", "!", "?", "。", "！", "？", " ", ""]
+
+# 混合检索配置
+retrieval_strategy: "hybrid"  # hybrid, vector_only, keyword_only
+hybrid_weights:
+  vector: 0.6
+  keyword: 0.4
+reranker_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+enable_reranking: false  # 暂时禁用重排序，先确保混合检索工作
+reranker_top_n: 5
